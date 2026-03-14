@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Bolão Oscar 2026</title>
+</head>
+<body>
+<header>
+<h1>Bolão do Oscar 2026</h1>
+<nav>
+<ul>
+<li><a href="index.html">Início</a></li>
+<li><a href="indicados.html">Indicados</a></li>
+<li><a href="analise.html">Análise</a></li>
+<li><a href="bolao.html">Bolão</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<form>
+<fieldset>
+<legend>Dados Pessoais</legend>
+<label>Nome:</label>
+<input type="text" required>
+<br><br>
+<label>Email:</label>
+<input type="email" required>
+<br><br>
+<label>Código de acesso:</label>
+<input type="password">
+<br><br>
+
+<label>Data que assistiu ao filme:</label>
+<input type="date">
+<br><br>
+<label>Cidade de origem:</label>
+<input list="cidades">
+<datalist id="cidades">
+<option value="Recife">
+<option value="Maceió">
+<option value="Rio de Janeiro">
+<option value="São Paulo">
+</datalist>
+</fieldset>
+<fieldset>
+<legend>Palpites</legend>
+<label>Categoria:</label>
+<select>
+<option>Melhor Filme</option>
+<option>Melhor Ator</option>
+<option>Melhor Atriz</option>
+<option>Melhor Direção</option>
+</select>
+<br><br>
+<p>Ator favorito:</p>
+<input type="radio" name="ator"> Wagner Moura
+<input type="radio" name="ator"> Cillian Murphy
+<input type="radio" name="ator"> Leonardo DiCaprio
+<br><br>
+<label>Nível de confiança na vitória brasileira:</label>
+<input type="range" min="0" max="100">
+<br><br>
+<label>Justificativa técnica:</label>
+
+<br>
+<textarea rows="5" cols="40"></textarea>
+<br><br>
+<input type="submit" value="Enviar Palpite">
+</fieldset>
+</form>
+</main>
+<footer>
+<p>&copy; 2026 Portal Oscar</p>
+<p>Data da cerimônia:
+<time datetime="2026-03-15">15 de março de 2026</time>
+</p>
+<address>
+Contato: <a href="mailto:contato@oscar2026.com">contato@oscar2026.com</a>
+</address>
+</footer>
+</body>
+</html>
